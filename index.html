@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GenZ Education - Học tập, sáng tạo, kết nối và truyền cảm hứng.">
+  <title>GenZ Education</title>
+
+  <style>
+    :root {
+      --navy: #102b70;
+      --blue: #0759d9;
+      --cyan: #10bceb;
+      --purple: #7928e8;
+      --orange: #f59b16;
+      --white: #ffffff;
+      --light: #f4f7fc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--light);
+      color: #172b4d;
+    }
+
+    header {
+      background: var(--white);
+      padding: 15px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 15px #102b7010;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 23px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav a {
+      color: var(--navy);
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: var(--blue);
+    }
+
+    .hero {
+      min-height: 520px;
+      padding: 90px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        radial-gradient(circle at 85% 20%, #10bceb55, transparent 30%),
+        linear-gradient(120deg, #102b70, #0759d9);
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 6vw, 62px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #e0edff;
+      max-width: 620px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--orange);
+      color: white;
+      padding: 14px 25px;
+      border-radius: 9px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 65px 8%;
+      text-align: center;
+    }
+
+    .section h2 {
+      color: var(--navy);
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .section-intro {
+      color: #66768c;
+      margin-bottom: 35px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px #102b7010;
+    }
+
+    .card h3 {
+      color: var(--blue);
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #66768c;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 28px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0;
+      }
+
+      .hero {
+        padding: 70px 7%;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html" class="brand">GenZ Education</a>
+
+    <nav>
+      <a href="#home">Trang chủ</a>
+      <a href="#ecosystem">Hệ sinh thái</a>
+      <a href="#about">Giới thiệu</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Học tập – Sáng tạo – Kết nối – Truyền cảm hứng</h1>
+
+        <p>
+          GenZ Education hướng đến xây dựng một hệ sinh thái
+          giáo dục số hiện đại, kết nối học sinh, giáo viên,
+          phụ huynh và cộng đồng giáo dục Việt Nam.
+        </p>
+
+        <a href="#ecosystem" class="button">
+          Khám phá hệ sinh thái
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="ecosystem">
+      <h2>Hệ sinh thái GenZ Education</h2>
+
+      <p class="section-intro">
+        Một nền tảng – nhiều không gian – cùng phát triển.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>GenZ Student</h3>
+          <p>Không gian học tập và phát triển dành cho học sinh.</p>
+        </article>
+
+        <article class="card">
+          <h3>GenZ Teacher</h3>
+          <p>Công cụ hỗ trợ giảng dạy và quản lý chuyên môn.</p>
+        </article>
+
+        <article class="card">
+          <h3>GenZ Library</h3>
+          <p>Thư viện học liệu và tài nguyên giáo dục số.</p>
+        </article>
+
+        <article class="card">
+          <h3>GenZ AI</h3>
+          <p>Trợ lý thông minh hỗ trợ học tập và sáng tạo.</p>
+        </article>
+
+        <article class="card">
+          <h3>GenZ Creative</h3>
+          <p>Không gian sáng tạo nội dung và sản phẩm giáo dục.</p>
+        </article>
+
+        <article class="card">
+          <h3>GenZ Community</h3>
+          <p>Kết nối và chia sẻ trong cộng đồng giáo dục.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>Về GenZ Education</h2>
+      <p class="section-intro">
+        Cùng kiến tạo một môi trường giáo dục số
+        nơi tri thức được khám phá và sẻ chia.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    © 2026 GenZ Education.
+    Học tập – Sáng tạo – Kết nối – Truyền cảm hứng.
+  </footer>
+
+</body>
+</html>
