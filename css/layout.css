@@ -16,3 +16,11 @@ main{width:100%;max-width:1900px;margin:0 auto;padding:0 var(--page-gutter) 52px
 .space-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:15px}.home-columns{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;margin-top:28px}.bottom-note{display:flex;align-items:center;justify-content:center;gap:12px;margin:45px auto 0;color:var(--gold);text-align:center}.bottom-note p{margin:0;font:italic 1rem var(--font-serif)}
 .page-intro{padding:clamp(38px,5vw,72px) 0 28px;max-width:950px}.page-intro h1{margin:9px 0 13px;color:var(--navy)}[data-theme="dark"] .page-intro h1{color:var(--ink)}.page-intro p{font-size:1.02rem;max-width:760px}.personal-intro{border-bottom:1px solid var(--line);margin-bottom:28px}.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.site-footer{background:#0b2947;color:#e5edf3;padding:34px var(--page-gutter) 17px}.footer-main,.footer-bottom{max-width:1800px;margin:auto}.footer-main{display:flex;align-items:center;justify-content:space-between;gap:25px;padding-bottom:25px}.footer-brand{display:flex;align-items:center;gap:13px}.footer-brand strong,.footer-brand small{display:block}.footer-brand strong{font:700 1.2rem var(--font-serif)}.footer-brand small{font-size:.72rem;color:#b6c7d5}.footer-main p{max-width:500px;color:#b6c7d5;font-size:.86rem}.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;display:flex;justify-content:space-between;color:#9eb2c2;font-size:.72rem}
 .toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);background:var(--navy-deep);color:#fff;padding:12px 18px;border-radius:5px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all var(--ease);z-index:100}.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* [06] TYPOGRAPHY SAFEGUARDS – HEADER / NAVIGATION / HERO */
+.brand-copy strong,.workspace-label,.workspace-nav a,.nav-link,.hero h1,.hero p,
+.section-heading h2,.page-intro h1,.heading-mark{
+  font-family:Arial,"Segoe UI",Tahoma,sans-serif;
+  font-synthesis:none;
+}
+.brand-copy strong,.hero h1,.page-intro h1,.section-heading h2{letter-spacing:normal}

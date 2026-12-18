@@ -10,9 +10,9 @@
   --line:#dce6ef;--surface:#fff;--surface-2:#f2f6fa;
   --success:#32805c;--shadow:0 14px 38px rgba(20,65,105,.09);
   /* [02] TYPOGRAPHY – FONT HỆ THỐNG HỖ TRỢ TIẾNG VIỆT, KHÔNG PHỤ THUỘC CDN */
-  --font-body:17px;--font-scale:1;
-  --font-serif:Georgia,"Times New Roman",serif;
-  --font-sans:"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  --font-body:16px;--font-scale:1;
+  --font-serif:Arial,"Segoe UI",Tahoma,sans-serif;
+  --font-sans:Arial,"Segoe UI",Tahoma,sans-serif;
   /* [03] LAYOUT – KHOẢNG CÁCH VÀ ĐỘ RỘNG */
   --page-gutter:clamp(18px,3.4vw,56px);--content-max:1720px;--header-height:78px;
   /* [04] MOTION – CHUYỂN ĐỘNG */
