@@ -1,0 +1,80 @@
+/* ==========================================================================
+   FILE: responsive.css | MODULE: GENZ PORTAL | VERSION: 1.0.0
+   CODE INDEX
+   [01] TABLET – MÀN HÌNH TRUNG BÌNH
+   [02] MOBILE – ĐIỆN THOẠI
+   [03] REDUCED MOTION – GIẢM CHUYỂN ĐỘNG
+   ========================================================================== */
+
+/* [01] TABLET – MÀN HÌNH TRUNG BÌNH */
+@media (max-width: 980px) {
+  :root { --header-height: 74px; }
+  .primary-nav { gap: 18px; }
+  .nav-link { font-size: .76rem; }
+  .hero-grid { gap: 10px; }
+  .hero-visual { transform: scale(.9); }
+  .space-grid { grid-template-columns: repeat(2, 1fr); }
+  .journey-grid { gap: 45px; }
+  .about-inner { grid-template-columns: 130px 1fr; gap: 35px; }
+  .about-seal { width: 125px; height: 125px; }
+  .about-quote { grid-column: 2; }
+}
+
+/* [02] MOBILE – ĐIỆN THOẠI */
+@media (max-width: 720px) {
+  .container { width: min(100% - 36px, var(--container)); }
+  .section { padding: 76px 0; }
+  .brand-logo { width: 40px; height: 40px; }
+  .brand-copy strong { font-size: 1.08rem; }
+  .brand-copy small { font-size: .5rem; }
+  .menu-toggle { display: grid; order: 3; }
+  .menu-lines, .menu-lines::before, .menu-lines::after { width: 19px; height: 1.5px; display: block; background: var(--navy-900); content: ""; }
+  .menu-lines { position: relative; }.menu-lines::before { position: absolute; top: -6px; }.menu-lines::after { position: absolute; top: 6px; }
+  .header-inner { gap: 8px; }
+  .primary-nav { position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 10px 20px 18px; border-bottom: 1px solid var(--line); background: var(--paper); box-shadow: var(--shadow); }
+  .primary-nav.open { display: flex; }
+  .nav-link { padding: 13px 4px; border-bottom: 1px solid var(--line); font-size: .9rem; }
+  .nav-link.active::after { display: none; }
+  .header-actions { margin-left: auto; gap: 2px; }.header-actions .icon-button { width: 36px; height: 36px; }.button-login { min-height: 37px; padding: 0 11px; font-size: .72rem; }
+  .hero-section { padding-top: 46px; }
+  .hero-grid { grid-template-columns: 1fr; gap: 0; }
+  .hero-content { padding: 8px 0 0; }
+  .hero-content h1 { margin: 18px 0; font-size: clamp(2.8rem, 12vw, 4.2rem); }
+  .hero-description { max-width: 540px; font-size: .94rem; }
+  .hero-actions { align-items: flex-start; gap: 17px; }
+  .hero-note { margin-top: 28px; font-size: .69rem; }
+  .hero-visual { min-height: 330px; margin-top: -4px; transform: scale(.82); }
+  .hero-bottom { font-size: .52rem; }
+  .search-wrap { align-items: stretch; flex-direction: column; gap: 14px; }
+  .search-box { width: 100%; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 16px; margin-bottom: 30px; }
+  .section-heading h2 { font-size: clamp(2.15rem, 9vw, 3rem); }
+  .section-intro { max-width: 520px; }
+  .space-grid, .highlight-grid { grid-template-columns: 1fr; gap: 14px; }
+  .space-card { min-height: 290px; }
+  .journey-section { padding: 72px 0; }
+  .journey-grid { grid-template-columns: 1fr; gap: 35px; }
+  .journey-copy h2 { font-size: 3rem; }
+  .stage:nth-child(2) { margin-left: 17px; }.stage:nth-child(3) { margin-left: 34px; }
+  .about-section { padding: 70px 0; }
+  .about-inner { grid-template-columns: 1fr; gap: 25px; }
+  .about-seal { width: 105px; height: 105px; }.about-seal span { font-size: 2.5rem; }
+  .about-quote { grid-column: auto; margin-top: 6px; }
+  .footer-main { align-items: flex-start; flex-direction: column; gap: 20px; }
+  .footer-links { flex-wrap: wrap; gap: 15px; }
+  .footer-bottom { flex-direction: column; gap: 7px; }
+}
+@media (max-width: 390px) {
+  .container { width: calc(100% - 28px); }
+  .brand { gap: 8px; }.brand-logo { width: 35px; height: 35px; }
+  .brand-copy strong { font-size: .98rem; }.brand-copy small { font-size: .44rem; }
+  .header-actions .icon-button { display: none; }
+  .hero-visual { margin-inline: -20px; transform: scale(.72); }
+  .hero-actions .button { width: 100%; }.hero-actions .text-link { padding: 3px 0; }
+  .search-box button { padding-inline: 11px; }
+}
+
+/* [03] REDUCED MOTION – GIẢM CHUYỂN ĐỘNG */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}

@@ -1,0 +1,79 @@
+/* ==========================================================================
+   FILE: components.css | MODULE: GENZ PORTAL | VERSION: 1.0.0
+   CODE INDEX
+   [01] BRAND – NHẬN DIỆN
+   [02] BUTTONS – NÚT
+   [03] ICON BUTTONS – NÚT BIỂU TƯỢNG
+   [04] SECTION LABELS – NHÃN PHÂN KHU
+   [05] SPACE CARDS – THẺ KHÔNG GIAN
+   [06] HIGHLIGHT CARDS – THẺ NỘI DUNG
+   ========================================================================== */
+
+/* [01] BRAND – NHẬN DIỆN */
+.brand { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.brand-logo { width: 46px; height: 46px; object-fit: contain; }
+.brand-copy { display: grid; line-height: 1.15; }
+.brand-copy strong { color: var(--navy-900); font-family: var(--font-display); font-size: 1.25rem; letter-spacing: -.02em; }
+.brand-copy small { margin-top: 5px; color: var(--gold); font-size: .58rem; font-weight: 700; letter-spacing: .16em; }
+
+/* [02] BUTTONS – NÚT */
+.button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 16px; padding: 0 21px; border: 1px solid transparent; border-radius: 7px; font-size: .87rem; font-weight: 650; cursor: pointer; transition: transform .2s, background .2s, border-color .2s; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: white; background: var(--navy-900); box-shadow: 0 8px 20px rgba(16,47,80,.17); }
+.button-primary:hover { background: var(--navy-700); }
+.button-outline { color: var(--navy-900); border-color: #cbd7df; background: transparent; }
+.button-light { color: var(--navy-900); background: var(--ivory); }
+.text-link { display: inline-flex; align-items: center; gap: 10px; color: var(--navy-900); font-size: .88rem; font-weight: 650; }
+
+/* [03] ICON BUTTONS – NÚT BIỂU TƯỢNG */
+.icon-button { width: 42px; height: 42px; display: grid; place-items: center; padding: 0; border: 1px solid transparent; border-radius: 50%; color: var(--navy-900); background: transparent; cursor: pointer; }
+.icon-button:hover { border-color: var(--line); background: var(--blue-050); }
+.icon-button svg { width: 19px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; }
+.menu-toggle { display: none; }
+
+/* [04] SECTION LABELS – NHÃN PHÂN KHU */
+.eyebrow { display: flex; align-items: center; gap: 11px; color: var(--gold); font-size: .68rem; font-weight: 750; letter-spacing: .19em; }
+.eyebrow-line { width: 29px; height: 1px; background: currentColor; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 48px; margin-bottom: 48px; }
+.section-heading h2 { margin: 17px 0 0; font-size: clamp(2.25rem, 4vw, 3.45rem); }
+.section-intro { max-width: 350px; margin: 0 0 5px; color: var(--muted); font-size: .95rem; }
+
+/* [05] SPACE CARDS – THẺ KHÔNG GIAN */
+.space-card { position: relative; min-height: 330px; display: flex; flex-direction: column; padding: 26px; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper); box-shadow: var(--shadow-soft); transition: transform .25s, box-shadow .25s, border-color .25s; }
+.space-card:hover { transform: translateY(-6px); border-color: var(--gold-light); box-shadow: var(--shadow); }
+.space-card-featured { background: linear-gradient(145deg, #f1f5f7, #fffefa 75%); }
+.space-card-personal { background: linear-gradient(145deg, #f8f3e9, #fffefa 80%); }
+.space-card-top { display: flex; align-items: center; justify-content: space-between; color: #8493a0; font-size: .64rem; font-weight: 750; letter-spacing: .13em; }
+.space-arrow { color: var(--gold); font-size: 1.25rem; }
+.space-icon { width: 54px; height: 54px; display: grid; place-items: center; margin: 28px 0 18px; border: 1px solid #d7e0e5; border-radius: 15px; color: var(--navy-800); background: rgba(234,241,246,.7); font-family: var(--font-display); font-size: 1.55rem; }
+.icon-arena { color: #9a7840; background: #f5f0e5; border-color: #e7dcc5; }
+.icon-library { color: #426e78; background: #eaf2f1; }
+.icon-blog { color: #80618b; background: #f2edf4; }
+.icon-personal { color: #96723c; background: #f6f0e4; }
+.space-card h3 { margin: 0 0 10px; font-family: var(--font-display); font-size: 1.55rem; font-weight: 500; }
+.space-card p { max-width: 330px; margin: 0 0 24px; color: var(--muted); font-size: .88rem; line-height: 1.7; }
+.space-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding-top: 17px; border-top: 1px solid var(--line); color: #7c8994; font-size: .61rem; font-weight: 750; letter-spacing: .12em; }
+.space-card-foot span { color: var(--gold); font-size: 1rem; }
+
+/* [06] HIGHLIGHT CARDS – THẺ NỘI DUNG */
+.highlight-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--paper); box-shadow: var(--shadow-soft); }
+.highlight-art { height: 190px; position: relative; display: grid; place-items: center; overflow: hidden; }
+.art-book { background: #e8eef1; }
+.art-ideas { background: #eee9e1; }
+.art-exam { background: #e8edf1; }
+.art-label { position: absolute; top: 18px; left: 20px; color: #728391; font-size: .58rem; font-weight: 800; letter-spacing: .18em; }
+.book-shape { width: 102px; height: 118px; display: flex; gap: 4px; padding: 12px; border: 1px solid #b8c7ce; border-radius: 4px 10px 10px 4px; background: #fdfbf4; box-shadow: 10px 10px 0 rgba(30,65,87,.1); transform: rotate(-7deg); }
+.book-shape i { flex: 1; border-radius: 2px; background: #d8e1e3; }
+.book-shape i:nth-child(2) { background: #b7c8cd; }
+.book-shape i:nth-child(3) { background: #e7d9bd; }
+.idea-orb { width: 92px; height: 92px; display: grid; place-items: center; border: 1px solid #c2a978; border-radius: 50%; color: #a48651; background: rgba(255,255,255,.42); font-size: 2.4rem; }
+.idea-ring { position: absolute; width: 160px; height: 160px; border: 1px solid rgba(164,134,81,.4); border-radius: 50%; }
+.exam-sheet { width: 105px; height: 132px; display: flex; flex-direction: column; gap: 9px; padding: 13px; border: 1px solid #c7d2d8; border-radius: 5px; background: #fffefa; box-shadow: 10px 10px 0 rgba(30,65,87,.08); transform: rotate(5deg); }
+.exam-sheet b { color: var(--navy-800); font-family: var(--font-display); font-size: 1.2rem; }
+.exam-sheet span { width: 100%; height: 4px; background: #dce4e8; }
+.exam-sheet small { margin-top: auto; color: var(--gold); font-size: .6rem; letter-spacing: .12em; }
+.highlight-body { padding: 23px 24px 25px; }
+.content-type { color: var(--gold); font-size: .61rem; font-weight: 800; letter-spacing: .15em; }
+.highlight-body h3 { margin: 10px 0 8px; font-family: var(--font-display); font-size: 1.32rem; font-weight: 500; line-height: 1.3; }
+.highlight-body p { min-height: 48px; margin: 0 0 18px; color: var(--muted); font-size: .83rem; }
+.coming-label { display: inline-block; padding: 6px 9px; border: 1px solid var(--line); border-radius: 4px; color: #7b8994; font-size: .56rem; font-weight: 750; letter-spacing: .1em; }
