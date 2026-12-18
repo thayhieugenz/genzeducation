@@ -1,17 +1,25 @@
-/* [00] FILE HEADER – GENZ EDUCATION / DESIGN TOKENS / v0.3.0 */
+/* [00] FILE HEADER – GENZ EDUCATION / DESIGN TOKENS / v0.3.2 */
 /* CODE INDEX: [01] Palette | [02] Typography | [03] Layout | [04] Motion */
 :root{
-  /* [01] PALETTE – XANH HỌC THUẬT, TRẮNG NGÀ, VÀNG ĐỒNG */
-  --navy:#123b63;--navy-deep:#0b2947;--blue:#245d8d;--blue-soft:#eaf1f7;
-  --ivory:#fbfaf6;--paper:#fffefa;--gold:#b28b4d;--gold-light:#d8bd87;
-  --ink:#203246;--muted:#687887;--line:#dce3e8;--surface:#fff;--surface-2:#f4f6f7;
-  --success:#47745e;--shadow:0 14px 38px rgba(20,48,72,.08);
-  /* [02] TYPOGRAPHY – CỠ CHỮ CƠ SỞ */
-  --font-body:17px;--font-scale:1;--font-serif:Georgia,"Times New Roman",serif;
-  --font-sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  /* [01] PALETTE – XANH DƯƠNG CHỦ ĐẠO, CAM NHẤN, GRADIENT */
+  --navy:#123b63;--navy-deep:#0b2947;--blue:#1769aa;--blue-bright:#2588d8;
+  --blue-soft:#eaf4fc;--orange:#f28a32;--orange-deep:#e66b20;--orange-soft:#fff1e5;
+  --gradient-brand:linear-gradient(115deg,#1267ad 0%,#2588d8 54%,#f28a32 100%);
+  --gradient-deep:linear-gradient(120deg,#0b2947 0%,#145b98 58%,#e8792f 120%);
+  --ivory:#f6f9fc;--paper:#ffffff;--ink:#203246;--muted:#687887;
+  --line:#dce6ef;--surface:#fff;--surface-2:#f2f6fa;
+  --success:#32805c;--shadow:0 14px 38px rgba(20,65,105,.09);
+  /* [02] TYPOGRAPHY – FONT HỆ THỐNG HỖ TRỢ TIẾNG VIỆT, KHÔNG PHỤ THUỘC CDN */
+  --font-body:17px;--font-scale:1;
+  --font-serif:Georgia,"Times New Roman",serif;
+  --font-sans:"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
   /* [03] LAYOUT – KHOẢNG CÁCH VÀ ĐỘ RỘNG */
   --page-gutter:clamp(18px,3.4vw,56px);--content-max:1720px;--header-height:78px;
   /* [04] MOTION – CHUYỂN ĐỘNG */
   --ease:180ms ease;
 }
-[data-theme="dark"]{--ivory:#111c28;--paper:#172535;--ink:#e7edf2;--muted:#a8b7c4;--line:#314252;--surface:#1b2b3c;--surface-2:#223447;--blue-soft:#20364a;--shadow:0 14px 38px rgba(0,0,0,.22)}
+[data-theme="dark"]{
+  --ivory:#101c2a;--paper:#17283a;--ink:#eaf1f7;--muted:#afbdca;
+  --line:#30465a;--surface:#1b3045;--surface-2:#22394f;--blue-soft:#203d58;
+  --orange-soft:#4b3020;--shadow:0 14px 38px rgba(0,0,0,.25)
+}

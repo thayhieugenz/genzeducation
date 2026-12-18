@@ -7,13 +7,14 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fbfaf6",
-  "theme_color": "#123b63",
+  "background_color": "#f6f9fc",
+  "theme_color": "#1769aa",
   "icons": [
     {
-      "src": "logo.png",
+      "src": "logo.png?v=0.3.2",
       "sizes": "any",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

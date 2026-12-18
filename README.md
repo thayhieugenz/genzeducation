@@ -37,3 +37,12 @@ Mỗi file có CODE INDEX và chú thích khu vực đánh số. Khi bổ sung/c
 - Đã bổ sung `manifest.webmanifest` và `sw.js` để hỗ trợ cài đặt PWA và bộ khung ngoại tuyến.
 - Dòng chân trang: “Dự án dạy học số được thiết kế bởi #thayHieuGenZ”.
 - PWA cần được phục vụ qua HTTPS (hoặc localhost). Tệp `logo.png` phải được bổ sung trước khi triển khai để biểu tượng hiển thị và cache thành công.
+
+
+## v0.3.2 – Nhận diện thương hiệu, font và icon
+- Logo header, footer và khu vực hero cùng lấy từ `logo.png` đặt cạnh `index.html`.
+- Khi thay logo, tăng chuỗi phiên bản `?v=...` trong `index.html` và `manifest.webmanifest` để trình duyệt tải ảnh mới.
+- Bộ icon SVG nét đơn giản được nhúng trực tiếp, không phụ thuộc thư viện icon hoặc font icon bên ngoài.
+- Font hệ thống có fallback hỗ trợ tiếng Việt; bảng màu xanh dương – cam và gradient thương hiệu.
+- Service worker đổi cache version; thiếu `logo.png` không còn làm thất bại quá trình cài service worker.
+**Lưu ý:** gói hiện tại vẫn chưa có tệp logo thật vì chưa nhận được file `logo.png`. Hãy đặt logo chính thức cạnh `index.html`.
