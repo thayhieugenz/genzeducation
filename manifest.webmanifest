@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "GenZ Education",
+  "short_name": "GenZ Edu",
+  "description": "Hệ sinh thái giáo dục số từ lớp 1 đến lớp 12.",
+  "lang": "vi-VN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#123b63",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
