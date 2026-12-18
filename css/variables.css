@@ -1,0 +1,19 @@
+/* ==========================================================================
+   FILE: variables.css | GENZ PORTAL | VERSION: 0.2.0
+   CODE INDEX
+   [01] COLOR TOKENS – BẢNG MÀU
+   [02] TYPOGRAPHY – KIỂU CHỮ
+   [03] LAYOUT TOKENS – BỐ CỤC
+   ========================================================================== */
+:root {
+  color-scheme: light;
+  --navy-950:#0b2037; --navy-900:#102f50; --navy-800:#173f65; --navy-700:#24577e;
+  --blue-100:#eaf1f6; --blue-050:#f4f7f9; --ivory:#fbfaf6; --paper:#fffefa;
+  --gold:#b49359; --gold-light:#d8c49a; --ink:#1b2d3e; --muted:#657586;
+  --line:#dce4e9; --white:#fff; --shadow:0 18px 48px rgba(16,47,80,.09);
+  --shadow-soft:0 8px 24px rgba(16,47,80,.06);
+}
+/* [02] TYPOGRAPHY – KIỂU CHỮ */
+:root { --font-display:Georgia,"Times New Roman",serif; --font-body:Inter,"Segoe UI",Arial,sans-serif; --base-size:17px; }
+/* [03] LAYOUT TOKENS – BỐ CỤC */
+:root { --page-pad:clamp(22px,4.2vw,76px); --radius-sm:10px; --radius-md:18px; --radius-lg:28px; --header-height:88px; }
